@@ -1,22 +1,10 @@
 {
-  "generatedAt": "2026-12-05T13:47:06.377Z",
+  "generatedAt": "2026-12-05T21:36:13.090Z",
   "routes": {
     "NEM-WAT": {
       "services": [
         {
-          "scheduledTime": "13:55",
-          "expectedTime": "On time",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 24,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "14:06",
+          "scheduledTime": "21:36",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -28,7 +16,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:10",
+          "scheduledTime": "21:40",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -40,7 +28,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:25",
+          "scheduledTime": "21:55",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -52,7 +40,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:36",
+          "scheduledTime": "22:06",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -64,7 +52,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:40",
+          "scheduledTime": "22:10",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -76,7 +64,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:55",
+          "scheduledTime": "22:25",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -88,9 +76,9 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:06",
+          "scheduledTime": "22:36",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "1",
           "operator": "South Western Railway",
           "durationMinutes": 25,
           "isCancelled": false,
@@ -100,9 +88,9 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:10",
+          "scheduledTime": "22:40",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "1",
           "operator": "South Western Railway",
           "durationMinutes": 26,
           "isCancelled": false,
@@ -112,7 +100,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:25",
+          "scheduledTime": "22:55",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -124,7 +112,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:36",
+          "scheduledTime": "23:06",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -136,11 +124,23 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:40",
+          "scheduledTime": "23:10",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
           "durationMinutes": 26,
+          "isCancelled": false,
+          "notStopping": false,
+          "destination": "London Waterloo",
+          "cancelReason": null,
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "23:25",
+          "expectedTime": "On time",
+          "platform": "TBC",
+          "operator": "South Western Railway",
+          "durationMinutes": 24,
           "isCancelled": false,
           "notStopping": false,
           "destination": "London Waterloo",
@@ -153,21 +153,9 @@
     "WAT-NEM": {
       "services": [
         {
-          "scheduledTime": "13:57",
+          "scheduledTime": "21:36",
           "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 22,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Strawberry Hill",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "14:06",
-          "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "1",
           "operator": "South Western Railway",
           "durationMinutes": 22,
           "isCancelled": false,
@@ -177,7 +165,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:12",
+          "scheduledTime": "21:42",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -189,7 +177,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:27",
+          "scheduledTime": "21:57",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -201,7 +189,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:36",
+          "scheduledTime": "22:06",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -213,7 +201,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:42",
+          "scheduledTime": "22:12",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -225,7 +213,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:57",
+          "scheduledTime": "22:27",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -237,7 +225,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:06",
+          "scheduledTime": "22:36",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -249,7 +237,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:12",
+          "scheduledTime": "22:42",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -261,7 +249,43 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:27",
+          "scheduledTime": "22:57",
+          "expectedTime": "Cancelled",
+          "platform": "TBC",
+          "operator": "South Western Railway",
+          "durationMinutes": null,
+          "isCancelled": true,
+          "notStopping": true,
+          "destination": "Strawberry Hill",
+          "cancelReason": "This service has been cancelled because of a member of train crew being unavailable",
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "23:06",
+          "expectedTime": "On time",
+          "platform": "TBC",
+          "operator": "South Western Railway",
+          "durationMinutes": 22,
+          "isCancelled": false,
+          "notStopping": false,
+          "destination": "Hampton Court",
+          "cancelReason": null,
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "23:12",
+          "expectedTime": "On time",
+          "platform": "TBC",
+          "operator": "South Western Railway",
+          "durationMinutes": 22,
+          "isCancelled": false,
+          "notStopping": false,
+          "destination": "Shepperton",
+          "cancelReason": null,
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "23:27",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -269,30 +293,6 @@
           "isCancelled": false,
           "notStopping": false,
           "destination": "Strawberry Hill",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "15:36",
-          "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 22,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Hampton Court",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "15:42",
-          "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 22,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Shepperton",
           "cancelReason": null,
           "delayReason": null
         }
@@ -302,19 +302,7 @@
     "NEM-RAY": {
       "services": [
         {
-          "scheduledTime": "13:55",
-          "expectedTime": "On time",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 2,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "14:06",
+          "scheduledTime": "21:36",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -326,7 +314,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:10",
+          "scheduledTime": "21:40",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -338,7 +326,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:25",
+          "scheduledTime": "21:55",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -350,7 +338,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:36",
+          "scheduledTime": "22:06",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -362,7 +350,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:40",
+          "scheduledTime": "22:10",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -374,7 +362,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:55",
+          "scheduledTime": "22:25",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -386,9 +374,9 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:06",
+          "scheduledTime": "22:36",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "1",
           "operator": "South Western Railway",
           "durationMinutes": 3,
           "isCancelled": false,
@@ -398,7 +386,19 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:10",
+          "scheduledTime": "22:40",
+          "expectedTime": "On time",
+          "platform": "1",
+          "operator": "South Western Railway",
+          "durationMinutes": 2,
+          "isCancelled": false,
+          "notStopping": false,
+          "destination": "London Waterloo",
+          "cancelReason": null,
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "22:55",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -410,19 +410,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:25",
-          "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 2,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "15:36",
+          "scheduledTime": "23:06",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -434,7 +422,19 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:40",
+          "scheduledTime": "23:10",
+          "expectedTime": "On time",
+          "platform": "TBC",
+          "operator": "South Western Railway",
+          "durationMinutes": 2,
+          "isCancelled": false,
+          "notStopping": false,
+          "destination": "London Waterloo",
+          "cancelReason": null,
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "23:25",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -451,7 +451,7 @@
     "RAY-NEM": {
       "services": [
         {
-          "scheduledTime": "13:46",
+          "scheduledTime": "21:46",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
@@ -463,7 +463,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "13:55",
+          "scheduledTime": "21:55",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
@@ -475,7 +475,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:01",
+          "scheduledTime": "22:01",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
@@ -487,7 +487,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:16",
+          "scheduledTime": "22:16",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
@@ -499,7 +499,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:25",
+          "scheduledTime": "22:25",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
@@ -511,7 +511,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:31",
+          "scheduledTime": "22:31",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
@@ -523,7 +523,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:46",
+          "scheduledTime": "22:46",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
@@ -535,43 +535,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:55",
-          "expectedTime": "On time",
-          "platform": "3",
-          "operator": "South Western Railway",
-          "durationMinutes": 3,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Hampton Court",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "15:01",
-          "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 3,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Shepperton",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "15:16",
-          "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 3,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Richmond",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "15:25",
+          "scheduledTime": "22:55",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -583,7 +547,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:31",
+          "scheduledTime": "23:01",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -595,14 +559,38 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:46",
+          "scheduledTime": "23:16",
+          "expectedTime": "Cancelled",
+          "platform": "TBC",
+          "operator": "South Western Railway",
+          "durationMinutes": null,
+          "isCancelled": true,
+          "notStopping": true,
+          "destination": "Richmond",
+          "cancelReason": "This service has been cancelled because of a member of train crew being unavailable",
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "23:25",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
           "durationMinutes": 3,
           "isCancelled": false,
           "notStopping": false,
-          "destination": "Richmond",
+          "destination": "Hampton Court",
+          "cancelReason": null,
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "23:31",
+          "expectedTime": "On time",
+          "platform": "TBC",
+          "operator": "South Western Railway",
+          "durationMinutes": 3,
+          "isCancelled": false,
+          "notStopping": false,
+          "destination": "Shepperton",
           "cancelReason": null,
           "delayReason": null
         }
@@ -612,7 +600,7 @@
     "NEM-VXH": {
       "services": [
         {
-          "scheduledTime": "13:55",
+          "scheduledTime": "21:36",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -624,7 +612,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:06",
+          "scheduledTime": "21:40",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -636,7 +624,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:10",
+          "scheduledTime": "21:55",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -648,7 +636,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:25",
+          "scheduledTime": "22:06",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -660,7 +648,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:36",
+          "scheduledTime": "22:10",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -672,7 +660,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:40",
+          "scheduledTime": "22:25",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -684,7 +672,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:55",
+          "scheduledTime": "22:36",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -696,7 +684,19 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:06",
+          "scheduledTime": "22:40",
+          "expectedTime": "On time",
+          "platform": "1",
+          "operator": "South Western Railway",
+          "durationMinutes": 19,
+          "isCancelled": false,
+          "notStopping": false,
+          "destination": "London Waterloo",
+          "cancelReason": null,
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "22:55",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -708,7 +708,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:10",
+          "scheduledTime": "23:06",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -720,7 +720,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:25",
+          "scheduledTime": "23:10",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -732,19 +732,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:36",
-          "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 19,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "15:40",
+          "scheduledTime": "23:25",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -761,31 +749,7 @@
     "VXH-NEM": {
       "services": [
         {
-          "scheduledTime": "13:46",
-          "expectedTime": "On time",
-          "platform": "8",
-          "operator": "South Western Railway",
-          "durationMinutes": 18,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Shepperton",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "14:01",
-          "expectedTime": "On time",
-          "platform": "8",
-          "operator": "South Western Railway",
-          "durationMinutes": 18,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Strawberry Hill",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "14:10",
+          "scheduledTime": "21:40",
           "expectedTime": "On time",
           "platform": "8",
           "operator": "South Western Railway",
@@ -797,7 +761,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:16",
+          "scheduledTime": "21:46",
           "expectedTime": "On time",
           "platform": "8",
           "operator": "South Western Railway",
@@ -809,7 +773,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:31",
+          "scheduledTime": "22:01",
           "expectedTime": "On time",
           "platform": "8",
           "operator": "South Western Railway",
@@ -821,7 +785,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:40",
+          "scheduledTime": "22:10",
           "expectedTime": "On time",
           "platform": "8",
           "operator": "South Western Railway",
@@ -833,7 +797,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "14:46",
+          "scheduledTime": "22:16",
           "expectedTime": "On time",
           "platform": "8",
           "operator": "South Western Railway",
@@ -845,9 +809,9 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:01",
+          "scheduledTime": "22:31",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "8",
           "operator": "South Western Railway",
           "durationMinutes": 18,
           "isCancelled": false,
@@ -857,7 +821,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:10",
+          "scheduledTime": "22:40",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -869,7 +833,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:16",
+          "scheduledTime": "22:46",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -881,19 +845,19 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:31",
-          "expectedTime": "On time",
+          "scheduledTime": "23:01",
+          "expectedTime": "Cancelled",
           "platform": "TBC",
           "operator": "South Western Railway",
-          "durationMinutes": 18,
-          "isCancelled": false,
-          "notStopping": false,
+          "durationMinutes": null,
+          "isCancelled": true,
+          "notStopping": true,
           "destination": "Strawberry Hill",
-          "cancelReason": null,
+          "cancelReason": "This service has been cancelled because of a member of train crew being unavailable",
           "delayReason": null
         },
         {
-          "scheduledTime": "15:40",
+          "scheduledTime": "23:10",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -905,7 +869,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "15:46",
+          "scheduledTime": "23:16",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -913,6 +877,18 @@
           "isCancelled": false,
           "notStopping": false,
           "destination": "Shepperton",
+          "cancelReason": null,
+          "delayReason": null
+        },
+        {
+          "scheduledTime": "23:31",
+          "expectedTime": "On time",
+          "platform": "TBC",
+          "operator": "South Western Railway",
+          "durationMinutes": 18,
+          "isCancelled": false,
+          "notStopping": false,
+          "destination": "Strawberry Hill",
           "cancelReason": null,
           "delayReason": null
         }
