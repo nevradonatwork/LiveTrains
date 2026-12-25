@@ -1,130 +1,28 @@
 {
-  "generatedAt": "2026-12-24T21:57:13.724Z",
+  "generatedAt": "2026-12-25T02:23:08.634Z",
   "routes": {
     "NEM-WAT": {
-      "services": [
-        {
-          "scheduledTime": "21:36",
-          "expectedTime": "21:57",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 34,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": "This service has been delayed by a fault on a train earlier"
-        }
-      ],
+      "services": [],
       "messages": []
     },
     "WAT-NEM": {
-      "services": [
-        {
-          "scheduledTime": "21:57",
-          "expectedTime": "On time",
-          "platform": "5",
-          "operator": "South Western Railway",
-          "durationMinutes": 22,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Strawberry Hill",
-          "cancelReason": null,
-          "delayReason": null
-        }
-      ],
+      "services": [],
       "messages": []
     },
     "NEM-RAY": {
-      "services": [
-        {
-          "scheduledTime": "21:36",
-          "expectedTime": "21:57",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 3,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": "This service has been delayed by a fault on a train earlier"
-        },
-        {
-          "scheduledTime": "22:36",
-          "expectedTime": "On time",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 3,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Wimbledon",
-          "cancelReason": null,
-          "delayReason": null
-        }
-      ],
+      "services": [],
       "messages": []
     },
     "RAY-NEM": {
-      "services": [
-        {
-          "scheduledTime": "21:55",
-          "expectedTime": "On time",
-          "platform": "3",
-          "operator": "South Western Railway",
-          "durationMinutes": 3,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Hampton Court",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "22:16",
-          "expectedTime": "On time",
-          "platform": "3",
-          "operator": "South Western Railway",
-          "durationMinutes": 3,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Strawberry Hill",
-          "cancelReason": null,
-          "delayReason": null
-        }
-      ],
+      "services": [],
       "messages": []
     },
     "NEM-VXH": {
-      "services": [
-        {
-          "scheduledTime": "21:36",
-          "expectedTime": "21:57",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 21,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": "This service has been delayed by a fault on a train earlier"
-        }
-      ],
+      "services": [],
       "messages": []
     },
     "VXH-NEM": {
-      "services": [
-        {
-          "scheduledTime": "22:01",
-          "expectedTime": "On time",
-          "platform": "8",
-          "operator": "South Western Railway",
-          "durationMinutes": 18,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Strawberry Hill",
-          "cancelReason": null,
-          "delayReason": null
-        }
-      ],
+      "services": [],
       "messages": []
     }
   }
