@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T16:00:35.445Z",
+  "generatedAt": "2026-12-27T20:34:57.470Z",
   "routes": {
     "NEM-WAT": {
       "services": [
         {
-          "scheduledTime": "16:40",
+          "scheduledTime": "20:40",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -16,9 +16,9 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "17:40",
+          "scheduledTime": "21:40",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "1",
           "operator": "South Western Railway",
           "durationMinutes": 28,
           "isCancelled": false,
@@ -33,9 +33,9 @@
     "WAT-NEM": {
       "services": [
         {
-          "scheduledTime": "16:46",
+          "scheduledTime": "20:46",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "14",
           "operator": "South Western Railway",
           "durationMinutes": 26,
           "isCancelled": false,
@@ -45,7 +45,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "17:46",
+          "scheduledTime": "21:46",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
@@ -62,7 +62,7 @@
     "NEM-RAY": {
       "services": [
         {
-          "scheduledTime": "16:40",
+          "scheduledTime": "20:40",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -74,11 +74,11 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "17:40",
+          "scheduledTime": "21:40",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "1",
           "operator": "South Western Railway",
-          "durationMinutes": 6,
+          "durationMinutes": 5,
           "isCancelled": false,
           "notStopping": false,
           "destination": "London Waterloo",
@@ -91,8 +91,8 @@
     "RAY-NEM": {
       "services": [
         {
-          "scheduledTime": "16:09",
-          "expectedTime": "16:11",
+          "scheduledTime": "21:09",
+          "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
           "durationMinutes": 3,
@@ -103,9 +103,9 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "17:09",
+          "scheduledTime": "22:09",
           "expectedTime": "On time",
-          "platform": "3",
+          "platform": "TBC",
           "operator": "South Western Railway",
           "durationMinutes": 3,
           "isCancelled": false,
@@ -120,7 +120,7 @@
     "NEM-VXH": {
       "services": [
         {
-          "scheduledTime": "16:40",
+          "scheduledTime": "20:40",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
@@ -132,9 +132,9 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "17:40",
+          "scheduledTime": "21:40",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "1",
           "operator": "South Western Railway",
           "durationMinutes": 23,
           "isCancelled": false,
@@ -149,7 +149,7 @@
     "VXH-NEM": {
       "services": [
         {
-          "scheduledTime": "16:51",
+          "scheduledTime": "20:51",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
@@ -161,7 +161,7 @@
           "delayReason": null
         },
         {
-          "scheduledTime": "17:51",
+          "scheduledTime": "21:51",
           "expectedTime": "On time",
           "platform": "TBC",
           "operator": "South Western Railway",
