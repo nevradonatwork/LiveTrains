@@ -1,58 +1,21 @@
 {
-  "generatedAt": "2026-12-27T20:34:57.470Z",
+  "generatedAt": "2026-12-28T00:15:28.831Z",
   "routes": {
     "NEM-WAT": {
-      "services": [
-        {
-          "scheduledTime": "20:40",
-          "expectedTime": "On time",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 28,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "21:40",
-          "expectedTime": "On time",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 28,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        }
-      ],
+      "services": [],
       "messages": []
     },
     "WAT-NEM": {
       "services": [
         {
-          "scheduledTime": "20:46",
+          "scheduledTime": "00:16",
           "expectedTime": "On time",
           "platform": "14",
           "operator": "South Western Railway",
-          "durationMinutes": 26,
+          "durationMinutes": 22,
           "isCancelled": false,
           "notStopping": false,
-          "destination": "Shepperton",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "21:46",
-          "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 26,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Shepperton",
+          "destination": "Strawberry Hill",
           "cancelReason": null,
           "delayReason": null
         }
@@ -62,26 +25,14 @@
     "NEM-RAY": {
       "services": [
         {
-          "scheduledTime": "20:40",
+          "scheduledTime": "00:26",
           "expectedTime": "On time",
           "platform": "1",
           "operator": "South Western Railway",
-          "durationMinutes": 6,
+          "durationMinutes": 3,
           "isCancelled": false,
           "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "21:40",
-          "expectedTime": "On time",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 5,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
+          "destination": "Wimbledon",
           "cancelReason": null,
           "delayReason": null
         }
@@ -91,26 +42,26 @@
     "RAY-NEM": {
       "services": [
         {
-          "scheduledTime": "21:09",
+          "scheduledTime": "00:32",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
           "durationMinutes": 3,
           "isCancelled": false,
           "notStopping": false,
-          "destination": "Shepperton",
+          "destination": "Guildford via Cobham",
           "cancelReason": null,
           "delayReason": null
         },
         {
-          "scheduledTime": "22:09",
+          "scheduledTime": "00:35",
           "expectedTime": "On time",
-          "platform": "TBC",
+          "platform": "3",
           "operator": "South Western Railway",
           "durationMinutes": 3,
           "isCancelled": false,
           "notStopping": false,
-          "destination": "Shepperton",
+          "destination": "Strawberry Hill",
           "cancelReason": null,
           "delayReason": null
         }
@@ -118,57 +69,20 @@
       "messages": []
     },
     "NEM-VXH": {
-      "services": [
-        {
-          "scheduledTime": "20:40",
-          "expectedTime": "On time",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 23,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "21:40",
-          "expectedTime": "On time",
-          "platform": "1",
-          "operator": "South Western Railway",
-          "durationMinutes": 23,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "London Waterloo",
-          "cancelReason": null,
-          "delayReason": null
-        }
-      ],
+      "services": [],
       "messages": []
     },
     "VXH-NEM": {
       "services": [
         {
-          "scheduledTime": "20:51",
+          "scheduledTime": "00:20",
           "expectedTime": "On time",
           "platform": "3",
           "operator": "South Western Railway",
-          "durationMinutes": 21,
+          "durationMinutes": 18,
           "isCancelled": false,
           "notStopping": false,
-          "destination": "Shepperton",
-          "cancelReason": null,
-          "delayReason": null
-        },
-        {
-          "scheduledTime": "21:51",
-          "expectedTime": "On time",
-          "platform": "TBC",
-          "operator": "South Western Railway",
-          "durationMinutes": 21,
-          "isCancelled": false,
-          "notStopping": false,
-          "destination": "Shepperton",
+          "destination": "Strawberry Hill",
           "cancelReason": null,
           "delayReason": null
         }
